@@ -1,0 +1,139 @@
+# BLPE en_us language file
+
+# Command usage
+commands.blpe.home.usage=/home [name]
+commands.blpe.sethome.usage=/sethome [name]
+commands.blpe.delhome.usage=/delhome [name]
+commands.blpe.homes.usage=/homes
+commands.blpe.phome.usage=/phome [name]
+commands.blpe.psethome.usage=/psethome [name]
+commands.blpe.pdelhome.usage=/pdelhome [name]
+commands.blpe.phomes.usage=/phomes
+commands.blpe.warp.usage=/warp [name|list]
+commands.blpe.warps.usage=/warps
+commands.blpe.setwarp.usage=/setwarp <name> [x y z [dimension]]
+commands.blpe.delwarp.usage=/delwarp <name>
+commands.blpe.spawn.usage=/spawn
+commands.blpe.back.usage=/back
+commands.blpe.rtp.usage=/rtp
+commands.blpe.tpl.usage=/tpl <target | x y z [dimension] | source target | source x y z [dimension]>
+commands.blpe.tpa.usage=/tpa <player>
+commands.blpe.tpahere.usage=/tpahere <player>
+commands.blpe.tpaccept.usage=/tpaccept [player]
+commands.blpe.tpdeny.usage=/tpdeny [player]
+commands.blpe.tpcancel.usage=/tpcancel [player]
+commands.blpe.ptp.usage=/ptp <player>
+
+# Common command messages
+blpe.command.player_only=Only players can use this command.
+blpe.command.no_manager=The teleport system is not available.
+blpe.command.invalid_name=Invalid name. Use 1-32 lowercase letters, digits, underscores or hyphens.
+blpe.command.no_permission=You do not have permission to use this command.
+blpe.command.invalid_dimension=Invalid dimension.
+blpe.player.not_found=Player "%s" is not online.
+blpe.list.entry=- %s
+
+# Teleport engine
+blpe.teleport.type.home=home
+blpe.teleport.type.party_home=party home
+blpe.teleport.type.warp=warp
+blpe.teleport.type.spawn=spawn
+blpe.teleport.type.back=back
+blpe.teleport.type.tpa=teleport request
+blpe.teleport.type.party_teleport=party teleport
+blpe.teleport.type.rtp=random teleport
+blpe.teleport.type.admin=admin teleport
+blpe.teleport.disabled=%s teleport is disabled.
+blpe.teleport.cooldown=%s teleport is on cooldown for %s more seconds.
+blpe.teleport.cross_dimension=%s teleport is not allowed across dimensions.
+blpe.teleport.invalid=Invalid teleport destination.
+blpe.teleport.world_missing=Destination dimension %s is not available.
+blpe.teleport.unsafe=No safe landing spot found at the destination.
+blpe.teleport.failed=Teleport failed.
+blpe.teleport.warmup=Teleporting (%s) in %s seconds...
+blpe.teleport.countdown=Teleporting in %s...
+blpe.teleport.cancelled=Teleport cancelled because you moved or took damage.
+blpe.teleport.party_cancelled=Party teleport cancelled because the party changed.
+blpe.teleport.player_unavailable=Player is unavailable for teleportation.
+
+# Personal homes
+blpe.home.not_found=Home "%s" not found.
+blpe.home.disabled=Personal homes are disabled.
+blpe.home.limit=You reached the maximum number of homes (%s).
+blpe.home.set=Home "%s" set.
+blpe.home.deleted=Home "%s" deleted.
+blpe.home.teleported=Teleported to home "%s".
+blpe.home.list_empty=You have no homes.
+blpe.home.list_header=Homes (%s):
+
+# Party homes
+blpe.partyhome.not_in_party=You are not in a party.
+blpe.partyhome.no_permission=You need at least the %s party role to edit party homes.
+blpe.partyhome.not_found=Party home "%s" not found.
+blpe.partyhome.disabled=Party homes are disabled.
+blpe.partyhome.limit=This party reached the maximum number of party homes (%s).
+blpe.partyhome.set=Party home "%s" set.
+blpe.partyhome.deleted=Party home "%s" deleted.
+blpe.partyhome.teleported=Teleported to party home "%s".
+blpe.partyhome.list_empty=Your party has no shared homes.
+blpe.partyhome.list_header=Shared homes for party "%s" (%s):
+
+# Warps
+blpe.warp.not_found=Warp "%s" not found.
+blpe.warp.list_empty=No warps have been set.
+blpe.warp.list_header=Warps (%s):
+blpe.warp.list_entry=- %1$s (dimension %2$s, %3$s, %4$s, %5$s)
+blpe.warp.dimension_required=You must specify a dimension when setting a warp from the console.
+blpe.warp.invalid_coordinates=Invalid coordinates.
+blpe.warp.invalid_dimension=Invalid dimension.
+blpe.warp.set=Warp "%s" set.
+blpe.warp.deleted=Warp "%s" deleted.
+blpe.warp.teleported=Teleported to warp "%s".
+
+# Spawn, back and random teleport
+blpe.spawn.success=Teleported to spawn.
+blpe.back.empty=No previous location to return to.
+blpe.back.success=Returned to your previous location.
+blpe.rtp.failed=Could not find a safe random location.
+blpe.rtp.teleported=Teleported to a random location.
+
+# Admin teleport
+blpe.tpl.teleported_player=Teleported to %s.
+blpe.tpl.teleported_coords=Teleported to %1$s, %2$s, %3$s (dimension %4$s).
+blpe.tpl.command_success=Teleported %s to %s.
+blpe.tpl.command_success_coords=Teleported %1$s to %2$s, %3$s, %4$s (dimension %5$s).
+blpe.tpl.incoming=%s teleported to you.
+blpe.tpl.failed=Failed to teleport %s.
+blpe.tpl.invalid_coordinates=Invalid coordinates.
+
+# Teleport requests and party teleport
+blpe.tpa.self=You cannot send a teleport request to yourself.
+blpe.tpa.sent=Teleport request sent to %s.
+blpe.tpa.sent_here=Teleport request sent to %s (they will teleport to you).
+blpe.tpa.received=%s wants to teleport to you. Use /tpaccept to accept (%s seconds).
+blpe.tpa.received_here=%s wants you to teleport to them. Use /tpaccept to accept (%s seconds).
+blpe.tpa.no_requests=You have no pending teleport requests.
+blpe.tpa.no_request_from=No pending teleport request from %s.
+blpe.tpa.sender_offline=Teleport request sender %s is no longer online.
+blpe.tpa.failed=Teleport request with %s could not be started.
+blpe.tpa.accepted_traveler=Accepted teleport request. Teleporting to %s...
+blpe.tpa.accepted_target=%s accepted your teleport request.
+blpe.tpa.denied_sender=%s denied your teleport request.
+blpe.tpa.denied_target=Denied teleport request from %s.
+blpe.tpa.no_outgoing=You have no outgoing teleport requests.
+blpe.tpa.cancelled_all=Cancelled %s outgoing teleport requests.
+blpe.tpa.cancelled=Cancelled teleport request to %s.
+blpe.tpa.cancelled_target=%s cancelled their teleport request.
+blpe.tpa.no_request_to=You have no pending teleport request to %s.
+blpe.tpa.expired_sender=Your teleport request to %s expired.
+blpe.tpa.expired_target=Teleport request from %s expired.
+blpe.ptp.not_in_party=You are not in a party.
+blpe.ptp.not_party_member=%s is not in your party.
+blpe.ptp.self=You cannot teleport to yourself.
+blpe.ptp.teleported=Teleported to party member %s.
+blpe.ptp.arrived=%s teleported to you.
+
+# Config
+config.blpe.general=General Settings
+config.blpe.teleport=Teleport Settings
+config.blpe.rtp=Random Teleport Settings

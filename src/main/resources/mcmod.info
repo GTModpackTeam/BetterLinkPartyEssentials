@@ -1,0 +1,13 @@
+[{
+    "modid": "${modid}",
+    "name": "${modname}",
+    "description": "Adds personal homes, warps, teleportation and shared party homes to BetterLinkPartyClaim parties.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["GTExpert Contributors"],
+    "credits": "",
+    "dependencies": [
+        "blpc",
+        "modularui"
+    ]
+}]

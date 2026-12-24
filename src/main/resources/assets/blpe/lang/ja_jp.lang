@@ -1,0 +1,139 @@
+# BLPE ja_jp language file
+
+# Command usage
+commands.blpe.home.usage=/home [名前]
+commands.blpe.sethome.usage=/sethome [名前]
+commands.blpe.delhome.usage=/delhome [名前]
+commands.blpe.homes.usage=/homes
+commands.blpe.phome.usage=/phome [名前]
+commands.blpe.psethome.usage=/psethome [名前]
+commands.blpe.pdelhome.usage=/pdelhome [名前]
+commands.blpe.phomes.usage=/phomes
+commands.blpe.warp.usage=/warp [名前|list]
+commands.blpe.warps.usage=/warps
+commands.blpe.setwarp.usage=/setwarp <名前> [x y z [ディメンション]]
+commands.blpe.delwarp.usage=/delwarp <名前>
+commands.blpe.spawn.usage=/spawn
+commands.blpe.back.usage=/back
+commands.blpe.rtp.usage=/rtp
+commands.blpe.tpl.usage=/tpl <対象 | x y z [ディメンション] | 対象1 対象2 | 対象1 x y z [ディメンション]>
+commands.blpe.tpa.usage=/tpa <プレイヤー>
+commands.blpe.tpahere.usage=/tpahere <プレイヤー>
+commands.blpe.tpaccept.usage=/tpaccept [プレイヤー]
+commands.blpe.tpdeny.usage=/tpdeny [プレイヤー]
+commands.blpe.tpcancel.usage=/tpcancel [プレイヤー]
+commands.blpe.ptp.usage=/ptp <プレイヤー>
+
+# Common command messages
+blpe.command.player_only=このコマンドはプレイヤーのみ使用できます。
+blpe.command.no_manager=テレポートシステムは利用できません。
+blpe.command.invalid_name=無効な名前です。1〜32文字の小文字英数字、アンダースコア、ハイフンを使用してください。
+blpe.command.no_permission=このコマンドを使用する権限がありません。
+blpe.command.invalid_dimension=無効なディメンションです。
+blpe.player.not_found=プレイヤー「%s」はオンラインではありません。
+blpe.list.entry=- %s
+
+# Teleport engine
+blpe.teleport.type.home=ホーム
+blpe.teleport.type.party_home=パーティーホーム
+blpe.teleport.type.warp=ワープ
+blpe.teleport.type.spawn=スポーン
+blpe.teleport.type.back=バック
+blpe.teleport.type.tpa=テレポートリクエスト
+blpe.teleport.type.party_teleport=パーティーテレポート
+blpe.teleport.type.rtp=ランダムテレポート
+blpe.teleport.type.admin=管理者テレポート
+blpe.teleport.disabled=%sテレポートは無効です。
+blpe.teleport.cooldown=%sテレポートはあと%s秒間クールダウン中です。
+blpe.teleport.cross_dimension=%sテレポートはディメンションを跨いで使用できません。
+blpe.teleport.invalid=無効なテレポート先です。
+blpe.teleport.world_missing=ディメンション%sは利用できません。
+blpe.teleport.unsafe=テレポート先に安全な着地地点が見つかりませんでした。
+blpe.teleport.failed=テレポートに失敗しました。
+blpe.teleport.warmup=%sで%s秒後にテレポートします...
+blpe.teleport.countdown=あと%s秒でテレポートします...
+blpe.teleport.cancelled=移動またはダメージを受けたためテレポートをキャンセルしました。
+blpe.teleport.party_cancelled=パーティーが変更されたためパーティーテレポートをキャンセルしました。
+blpe.teleport.player_unavailable=プレイヤーはテレポートできない状態です。
+
+# Personal homes
+blpe.home.not_found=ホーム「%s」は見つかりません。
+blpe.home.disabled=個人ホームは無効です。
+blpe.home.limit=ホームの上限数（%s）に達しています。
+blpe.home.set=ホーム「%s」を設定しました。
+blpe.home.deleted=ホーム「%s」を削除しました。
+blpe.home.teleported=ホーム「%s」にテレポートしました。
+blpe.home.list_empty=ホームは設定されていません。
+blpe.home.list_header=ホーム一覧（%s）:
+
+# Party homes
+blpe.partyhome.not_in_party=パーティーに所属していません。
+blpe.partyhome.no_permission=パーティーホームを編集するには%s以上のパーティー権限が必要です。
+blpe.partyhome.not_found=パーティーホーム「%s」は見つかりません。
+blpe.partyhome.disabled=パーティーホームは無効です。
+blpe.partyhome.limit=このパーティーのパーティーホーム上限数（%s）に達しています。
+blpe.partyhome.set=パーティーホーム「%s」を設定しました。
+blpe.partyhome.deleted=パーティーホーム「%s」を削除しました。
+blpe.partyhome.teleported=パーティーホーム「%s」にテレポートしました。
+blpe.partyhome.list_empty=パーティーに共有ホームはありません。
+blpe.partyhome.list_header=パーティー「%s」の共有ホーム一覧（%s）:
+
+# Warps
+blpe.warp.not_found=ワープ「%s」は見つかりません。
+blpe.warp.list_empty=ワープは設定されていません。
+blpe.warp.list_header=ワープ一覧（%s）:
+blpe.warp.list_entry=- %1$s（ディメンション%2$s、%3$s、%4$s、%5$s）
+blpe.warp.dimension_required=コンソールからワープを設定する場合はディメンションを指定してください。
+blpe.warp.invalid_coordinates=無効な座標です。
+blpe.warp.invalid_dimension=無効なディメンションです。
+blpe.warp.set=ワープ「%s」を設定しました。
+blpe.warp.deleted=ワープ「%s」を削除しました。
+blpe.warp.teleported=ワープ「%s」にテレポートしました。
+
+# Spawn, back and random teleport
+blpe.spawn.success=スポーンにテレポートしました。
+blpe.back.empty=戻れる前の位置がありません。
+blpe.back.success=前の位置に戻りました。
+blpe.rtp.failed=安全なランダム位置が見つかりませんでした。
+blpe.rtp.teleported=ランダムな位置にテレポートしました。
+
+# Admin teleport
+blpe.tpl.teleported_player=%sにテレポートしました。
+blpe.tpl.teleported_coords=%1$s、%2$s、%3$s（ディメンション%4$s）にテレポートしました。
+blpe.tpl.command_success=%sを%sにテレポートしました。
+blpe.tpl.command_success_coords=%1$sを%2$s、%3$s、%4$s（ディメンション%5$s）にテレポートしました。
+blpe.tpl.incoming=%sがあなたの場所にテレポートしました。
+blpe.tpl.failed=%sのテレポートに失敗しました。
+blpe.tpl.invalid_coordinates=無効な座標です。
+
+# Teleport requests and party teleport
+blpe.tpa.self=自分自身にテレポートリクエストは送信できません。
+blpe.tpa.sent=%sにテレポートリクエストを送信しました。
+blpe.tpa.sent_here=%sにテレポートリクエストを送信しました（相手があなたの場所へ移動します）。
+blpe.tpa.received=%sがあなたの場所へのテレポートを希望しています。/tpacceptで承認できます（%s秒）。
+blpe.tpa.received_here=%sがあなたを相手の場所へテレポートさせようとしています。/tpacceptで承認できます（%s秒）。
+blpe.tpa.no_requests=保留中のテレポートリクエストはありません。
+blpe.tpa.no_request_from=%sからの保留中のテレポートリクエストはありません。
+blpe.tpa.sender_offline=テレポートリクエストの送信者%sはオフラインになりました。
+blpe.tpa.failed=%sとのテレポートリクエストを開始できませんでした。
+blpe.tpa.accepted_traveler=テレポートリクエストを承認しました。%sへテレポートします...
+blpe.tpa.accepted_target=%sがあなたのテレポートリクエストを承認しました。
+blpe.tpa.denied_sender=%sがあなたのテレポートリクエストを拒否しました。
+blpe.tpa.denied_target=%sからのテレポートリクエストを拒否しました。
+blpe.tpa.no_outgoing=送信中のテレポートリクエストはありません。
+blpe.tpa.cancelled_all=送信中のテレポートリクエストを%s件キャンセルしました。
+blpe.tpa.cancelled=%sへのテレポートリクエストをキャンセルしました。
+blpe.tpa.cancelled_target=%sがテレポートリクエストをキャンセルしました。
+blpe.tpa.no_request_to=%sへの保留中のテレポートリクエストはありません。
+blpe.tpa.expired_sender=%sへのテレポートリクエストが期限切れになりました。
+blpe.tpa.expired_target=%sからのテレポートリクエストが期限切れになりました。
+blpe.ptp.not_in_party=パーティーに所属していません。
+blpe.ptp.not_party_member=%sはあなたのパーティーに所属していません。
+blpe.ptp.self=自分自身にテレポートすることはできません。
+blpe.ptp.teleported=パーティーメンバー%sの場所にテレポートしました。
+blpe.ptp.arrived=%sがあなたの場所にテレポートしました。
+
+# Config
+config.blpe.general=一般設定
+config.blpe.teleport=テレポート設定
+config.blpe.rtp=ランダムテレポート設定
