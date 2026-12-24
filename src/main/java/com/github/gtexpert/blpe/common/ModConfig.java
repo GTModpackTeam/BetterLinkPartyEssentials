@@ -149,6 +149,10 @@ public final class ModConfig {
         @Config.Name("Avoid Water Biomes")
         @Config.Comment("Skip ocean, river, beach and swamp biomes when choosing a random destination.")
         public boolean avoidWaterBiomes = true;
+
+        @Config.Name("Avoid Claimed Chunks")
+        @Config.Comment("Skip chunks claimed by BLPC players or parties when choosing a random destination.")
+        public boolean avoidClaimedChunks = true;
     }
 
     /**

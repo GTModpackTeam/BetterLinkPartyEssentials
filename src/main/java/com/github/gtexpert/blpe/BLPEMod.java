@@ -19,7 +19,7 @@ import net.minecraftforge.fml.common.Mod;
      version = Tags.VERSION,
      name = Tags.MODNAME,
      acceptedMinecraftVersions = "[1.12.2]",
-     dependencies = "required-after:blpc@[0.19.0-beta,);required-after:modularui;")
+     dependencies = "required-after:blpc@[0.20.0-beta,);required-after:modularui;")
 public class BLPEMod {
 
     public static BLPEMod INSTANCE;

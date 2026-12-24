@@ -40,5 +40,5 @@
 dependencies {
     // Published dependencies
     implementation("com.cleanroommc:modularui:3.1.6") { transitive = false } // ModularUI 3.1.6
-    implementation(rfg.deobf("curse.maven:better-link-party-claim-1530505:9945560")) { transitive = false } // BLPC 0.19.0-beta
+    implementation("com.github.gtexpert:blpc:0.20.0-beta") { transitive = false } // BLPC 0.20.0-beta (local Maven)
 }

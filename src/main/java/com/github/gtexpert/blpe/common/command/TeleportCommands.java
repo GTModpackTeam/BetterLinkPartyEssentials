@@ -139,7 +139,7 @@ public final class TeleportCommands {
             }
             TeleportPoint destination = TeleportSafety.findRandomDestination(world,
                     ModConfig.rtp.minDistance, ModConfig.rtp.maxDistance, ModConfig.rtp.maxTries,
-                    ModConfig.rtp.avoidWaterBiomes);
+                    ModConfig.rtp.avoidWaterBiomes, ModConfig.rtp.avoidClaimedChunks);
             if (destination == null) {
                 CommandHelper.sendError(sender, "blpe.rtp.failed");
                 return;

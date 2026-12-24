@@ -12,6 +12,8 @@ import net.minecraft.world.World;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.border.WorldBorder;
 
+import com.github.gtexpert.blpc.api.util.ClaimQueryUtil;
+
 /**
  * Server-side landing safety checks and random destination search.
  */
@@ -91,12 +93,13 @@ public final class TeleportSafety {
 
     /**
      * Searches for a safe random landing spot in the given world around the
-     * world spawn. Avoids the world border outside, optionally skips water-like
-     * biomes, liquid columns and hazardous blocks.
+     * world spawn. Avoids the world border outside, optionally skips claimed
+     * chunks and water-like biomes, liquid columns and hazardous blocks.
      */
     @Nullable
     public static TeleportPoint findRandomDestination(World world, int minDistance, int maxDistance,
-                                                      int maxTries, boolean avoidWaterBiomes) {
+                                                      int maxTries, boolean avoidWaterBiomes,
+                                                      boolean avoidClaimedChunks) {
         if (world == null) return null;
         int min = Math.max(0, minDistance);
         int max = Math.max(1, maxDistance);
@@ -124,11 +127,15 @@ public final class TeleportSafety {
             int bz = floor(z);
             if (!border.contains(new BlockPos(bx, 64, bz))) continue;
 
+            int chunkX = bx >> 4;
+            int chunkZ = bz >> 4;
+            if (avoidClaimedChunks && ClaimQueryUtil.isClaimed(chunkX, chunkZ, dimension)) continue;
+
             BlockPos columnBase = new BlockPos(bx, 0, bz);
             if (avoidWaterBiomes && isWaterBiome(world.getBiome(columnBase))) continue;
 
             // Ensure the chunk is loaded/generated for the scan.
-            world.getChunk(bx >> 4, bz >> 4);
+            world.getChunk(chunkX, chunkZ);
 
             TeleportPoint candidate = findSurfaceDestination(world, dimension, bx, bz);
             if (candidate != null) {

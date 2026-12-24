@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.1.0-beta]
+## [0.1.0]
 
 ### Added
 
@@ -19,7 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Teleport requests: `/tpa`, `/tpahere`, `/tpaccept`, `/tpdeny`, `/tpcancel`.
 - Admin teleport: `/tpl` for self, player-to-player and coordinate targets.
 - Configurable per-type warmups, cooldowns, enabled flags and cross-dimension rules.
-- Safe landing search, world border checks for RTP, optional water-biome avoidance, rider dismounting.
+- Safe landing search, world border checks for RTP, optional water-biome and BLPC claimed-chunk avoidance, rider dismounting.
 - Forge permission nodes for admin commands, cross-dimension bypass, warmup bypass and cooldown bypass.
 - Persistent storage for homes, party homes, warps, back history and cooldown timestamps via `WorldSavedData`.
 - English and Japanese language files.
@@ -27,7 +27,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Limitations
 
 - No miscellaneous utility/admin commands (fly, god, heal, inventory, trash, etc.) in this release.
-- RTP does not avoid BLPC claimed chunks until BLPC provides a public claim-query API.
 - No BLPC Addons-menu GUI yet.
 
-[0.1.0-beta]: https://github.com/GTModpackTeam/BetterLinkPartyEssentials/releases/tag/v0.1.0-beta
+[0.1.0]: https://github.com/GTModpackTeam/BetterLinkPartyEssentials/releases/tag/v0.1.0

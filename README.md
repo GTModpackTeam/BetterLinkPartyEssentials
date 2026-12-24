@@ -35,7 +35,7 @@ BLPC stays focused on parties, chunk claims and protection; BLPE is a separate a
 
 - `/spawn` teleports to the configured spawn dimension's world spawn.
 - `/back` returns to your latest recorded teleport or death location. Successful teleports (except `/back` itself) and deaths are recorded, newest first.
-- `/rtp` searches for a random safe location around the world spawn, inside the world border and away from water-like biomes by default.
+- `/rtp` searches for a random safe location around the world spawn, inside the world border, avoiding water-like biomes and BLPC claimed chunks by default.
 
 ### Teleport requests
 
@@ -68,7 +68,7 @@ BLPC stays focused on parties, chunk claims and protection; BLPE is a separate a
 ## Requirements
 
 - Minecraft 1.12.2 with Forge
-- **Required:** [BetterLinkPartyClaim](https://github.com/GTModpackTeam/BetterLinkPartyClaim) 0.19.0-beta or newer
+- **Required:** [BetterLinkPartyClaim](https://github.com/GTModpackTeam/BetterLinkPartyClaim) 0.20.0-beta or newer
 - **Required:** [ModularUI](https://www.curseforge.com/minecraft/mc-mods/modularui) 3.1.6 (declared by BLPC)
 - **Required by BLPC:** [MixinBooter](https://www.curseforge.com/minecraft/mc-mods/mixin-booter) 10.7
 - Java 8 compatible runtime
@@ -97,7 +97,6 @@ BLPE creates its configuration under `config/blpe/blpe.cfg` and supports the For
 ## Current limitations
 
 - Miscellaneous FTB Utilities-style utility commands (fly, god, heal, inventory, trash, nick, mute, killall, recording, shutdown, and so on) are intentionally not included in this first release. BLPE focuses on teleportation and party sharing.
-- `/rtp` does not yet avoid BLPC claimed chunks, because BLPC 0.19.0 does not expose a public claim-query API. It does respect the world border, avoid water-like biomes and reject liquid or unsafe columns.
 - There is no BLPC Addons-menu UI yet; all features are command/config based.
 - Teleport warmups and pending TPA requests are not persisted across server restarts. Saved homes, warps, party homes, back history and cooldown timestamps are persisted.
 
