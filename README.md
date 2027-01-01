@@ -28,7 +28,7 @@ BLPC stays focused on parties, chunk claims and protection; BLPE is a separate a
 - `/phome [name]` teleports to a shared party home
 - `/pdelhome [name]` removes a shared party home
 - `/phomes` lists your party's shared homes
-- Setting and deleting requires the configured minimum party role (`ADMIN` by default; owners always qualify)
+- Setting and deleting party homes requires the party owner or a party moderator (`ADMIN`)
 - Party homes are stored by the party's UUID and are deleted automatically when the party disbands (including BLPC backing party IDs)
 - `/ptp <player>` teleports you to an online member of your own party
 

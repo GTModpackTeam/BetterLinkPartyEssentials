@@ -31,7 +31,7 @@ public final class TeleportCommands {
 
     private TeleportCommands() {}
 
-    public static class SpawnCommand extends CommandBase {
+    public static class SpawnCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -41,11 +41,6 @@ public final class TeleportCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.spawn.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -67,7 +62,7 @@ public final class TeleportCommands {
         }
     }
 
-    public static class BackCommand extends CommandBase {
+    public static class BackCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -77,11 +72,6 @@ public final class TeleportCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.back.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -105,7 +95,7 @@ public final class TeleportCommands {
         }
     }
 
-    public static class RtpCommand extends CommandBase {
+    public static class RtpCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -115,11 +105,6 @@ public final class TeleportCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.rtp.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override

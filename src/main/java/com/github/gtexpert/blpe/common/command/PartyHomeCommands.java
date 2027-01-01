@@ -43,9 +43,8 @@ public final class PartyHomeCommands {
 
     private static boolean canEdit(ICommandSender sender, EntityPlayerMP player, Party party) {
         PartyRole current = party.getRole(player.getUniqueID());
-        PartyRole required = ModConfig.getPartyHomeEditRole();
-        if (current == null || current.ordinal() < required.ordinal()) {
-            CommandHelper.sendError(sender, "blpe.partyhome.no_permission", required.name());
+        if (current != PartyRole.OWNER && current != PartyRole.ADMIN) {
+            CommandHelper.sendError(sender, "blpe.partyhome.no_permission");
             return false;
         }
         return true;
@@ -59,7 +58,7 @@ public final class PartyHomeCommands {
         return new java.util.ArrayList<>(manager.getData().getPartyHomes(party.getPartyId()).keySet());
     }
 
-    public static class PartyHomeCommand extends CommandBase {
+    public static class PartyHomeCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -69,11 +68,6 @@ public final class PartyHomeCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.phome.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -112,7 +106,7 @@ public final class PartyHomeCommands {
         }
     }
 
-    public static class PartySetHomeCommand extends CommandBase {
+    public static class PartySetHomeCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -122,11 +116,6 @@ public final class PartyHomeCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.psethome.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -173,7 +162,7 @@ public final class PartyHomeCommands {
         }
     }
 
-    public static class PartyDelHomeCommand extends CommandBase {
+    public static class PartyDelHomeCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -183,11 +172,6 @@ public final class PartyHomeCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.pdelhome.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -224,7 +208,7 @@ public final class PartyHomeCommands {
         }
     }
 
-    public static class PartyHomesCommand extends CommandBase {
+    public static class PartyHomesCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -234,11 +218,6 @@ public final class PartyHomeCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.phomes.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override

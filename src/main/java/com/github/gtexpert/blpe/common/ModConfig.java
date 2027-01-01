@@ -1,14 +1,11 @@
 package com.github.gtexpert.blpe.common;
 
-import java.util.Locale;
-
 import net.minecraftforge.common.config.Config;
 import net.minecraftforge.common.config.ConfigManager;
 import net.minecraftforge.fml.client.event.ConfigChangedEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 
-import com.github.gtexpert.blpc.api.party.PartyRole;
 import com.github.gtexpert.blpe.Tags;
 
 /**
@@ -43,10 +40,6 @@ public final class ModConfig {
         @Config.Comment("Maximum number of shared homes per party. Set to 0 to disable party homes.")
         @Config.RangeInt(min = 0, max = 1000)
         public int maxPartyHomes = 5;
-
-        @Config.Name("Party Home Edit Role")
-        @Config.Comment("Minimum party role allowed to set or delete shared party homes: MEMBER, ADMIN or OWNER.")
-        public String partyHomeEditRole = "ADMIN";
 
         @Config.Name("TPA Request Timeout Seconds")
         @Config.Comment("How long a /tpa or /tpahere request stays valid, in seconds.")
@@ -153,19 +146,6 @@ public final class ModConfig {
         @Config.Name("Avoid Claimed Chunks")
         @Config.Comment("Skip chunks claimed by BLPC players or parties when choosing a random destination.")
         public boolean avoidClaimedChunks = true;
-    }
-
-    /**
-     * Parses the configured party-home edit role, falling back to ADMIN for invalid values.
-     */
-    public static PartyRole getPartyHomeEditRole() {
-        String configured = general.partyHomeEditRole;
-        if (configured == null) return PartyRole.ADMIN;
-        try {
-            return PartyRole.valueOf(configured.trim().toUpperCase(Locale.ROOT));
-        } catch (IllegalArgumentException e) {
-            return PartyRole.ADMIN;
-        }
     }
 
     // Sync config values immediately when changed via the in-game settings GUI.

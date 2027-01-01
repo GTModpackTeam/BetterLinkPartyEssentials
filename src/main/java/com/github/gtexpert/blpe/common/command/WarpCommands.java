@@ -60,7 +60,7 @@ public final class WarpCommands {
         return new ArrayList<>(manager.getData().getWarps().keySet());
     }
 
-    public static class WarpCommand extends CommandBase {
+    public static class WarpCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -70,11 +70,6 @@ public final class WarpCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.warp.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -122,7 +117,7 @@ public final class WarpCommands {
         }
     }
 
-    public static class WarpsCommand extends CommandBase {
+    public static class WarpsCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -132,11 +127,6 @@ public final class WarpCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.warps.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override

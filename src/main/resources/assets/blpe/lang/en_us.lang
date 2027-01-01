@@ -68,7 +68,7 @@ blpe.home.list_header=Homes (%s):
 
 # Party homes
 blpe.partyhome.not_in_party=You are not in a party.
-blpe.partyhome.no_permission=You need at least the %s party role to edit party homes.
+blpe.partyhome.no_permission=Only the party owner or a party moderator can edit party homes.
 blpe.partyhome.not_found=Party home "%s" not found.
 blpe.partyhome.disabled=Party homes are disabled.
 blpe.partyhome.limit=This party reached the maximum number of party homes (%s).
