@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0]
+
+### Changed
+
+- Require BetterLinkPartyClaim 0.22.0-beta or newer and use its public `PermissionUtil` for BLPE permission checks. Existing permission nodes and their defaults are unchanged.
+- Restrict `/psethome` and `/pdelhome` to party owners and moderators. Remove the configurable minimum role for editing party homes.
+
+### Fixed
+
+- Allow non-operators to run regular home, warp and teleport commands without granting access to admin commands.
+
 ## [0.1.0]
 
 ### Added

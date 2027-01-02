@@ -1,10 +1,11 @@
 package com.github.gtexpert.blpe.common;
 
 import net.minecraft.command.ICommandSender;
-import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraftforge.server.permission.DefaultPermissionLevel;
 import net.minecraftforge.server.permission.PermissionAPI;
 
+import com.github.gtexpert.blpc.api.util.PermissionUtil;
 import com.github.gtexpert.blpe.Tags;
 
 /**
@@ -42,17 +43,14 @@ public final class Permissions {
                 "Skips BLPE teleport cooldowns");
     }
 
-    public static boolean hasPermission(EntityPlayer player, String node) {
-        return player != null && PermissionAPI.hasPermission(player, node);
+    public static boolean hasPermission(EntityPlayerMP player, String node) {
+        return player != null && PermissionUtil.hasPermission(player, node, 2);
     }
 
     /**
      * Admin permission check that also works for non-player senders (console, command blocks).
      */
     public static boolean hasAdminPermission(ICommandSender sender) {
-        if (sender instanceof EntityPlayer) {
-            return PermissionAPI.hasPermission((EntityPlayer) sender, COMMAND_ADMIN);
-        }
-        return sender != null && sender.canUseCommand(2, Tags.MODID);
+        return sender != null && PermissionUtil.hasPermission(sender, COMMAND_ADMIN, 2);
     }
 }
