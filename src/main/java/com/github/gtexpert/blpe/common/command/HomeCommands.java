@@ -27,7 +27,7 @@ public final class HomeCommands {
 
     private HomeCommands() {}
 
-    public static class HomeCommand extends CommandBase {
+    public static class HomeCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -37,11 +37,6 @@ public final class HomeCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.home.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -80,7 +75,7 @@ public final class HomeCommands {
         }
     }
 
-    public static class SetHomeCommand extends CommandBase {
+    public static class SetHomeCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -90,11 +85,6 @@ public final class HomeCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.sethome.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -138,7 +128,7 @@ public final class HomeCommands {
         }
     }
 
-    public static class DelHomeCommand extends CommandBase {
+    public static class DelHomeCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -148,11 +138,6 @@ public final class HomeCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.delhome.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -190,7 +175,7 @@ public final class HomeCommands {
         }
     }
 
-    public static class HomesCommand extends CommandBase {
+    public static class HomesCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -200,11 +185,6 @@ public final class HomeCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.homes.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override

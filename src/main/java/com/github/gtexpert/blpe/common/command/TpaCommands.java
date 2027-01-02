@@ -47,7 +47,7 @@ public final class TpaCommands {
         return target;
     }
 
-    public static class TpaCommand extends CommandBase {
+    public static class TpaCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -57,11 +57,6 @@ public final class TpaCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.tpa.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -90,7 +85,7 @@ public final class TpaCommands {
         }
     }
 
-    public static class TpaHereCommand extends CommandBase {
+    public static class TpaHereCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -100,11 +95,6 @@ public final class TpaCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.tpahere.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -133,7 +123,7 @@ public final class TpaCommands {
         }
     }
 
-    public static class TpaAcceptCommand extends CommandBase {
+    public static class TpaAcceptCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -143,11 +133,6 @@ public final class TpaCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.tpaccept.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -174,7 +159,7 @@ public final class TpaCommands {
         }
     }
 
-    public static class TpaDenyCommand extends CommandBase {
+    public static class TpaDenyCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -184,11 +169,6 @@ public final class TpaCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.tpdeny.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -215,7 +195,7 @@ public final class TpaCommands {
         }
     }
 
-    public static class TpaCancelCommand extends CommandBase {
+    public static class TpaCancelCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -225,11 +205,6 @@ public final class TpaCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.tpcancel.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override
@@ -256,7 +231,7 @@ public final class TpaCommands {
         }
     }
 
-    public static class PtpCommand extends CommandBase {
+    public static class PtpCommand extends PlayerCommand {
 
         @Override
         public @NotNull String getName() {
@@ -266,11 +241,6 @@ public final class TpaCommands {
         @Override
         public @NotNull String getUsage(ICommandSender sender) {
             return "commands.blpe.ptp.usage";
-        }
-
-        @Override
-        public int getRequiredPermissionLevel() {
-            return 0;
         }
 
         @Override

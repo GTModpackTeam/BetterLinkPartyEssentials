@@ -28,7 +28,7 @@ BLPC stays focused on parties, chunk claims and protection; BLPE is a separate a
 - `/phome [name]` teleports to a shared party home
 - `/pdelhome [name]` removes a shared party home
 - `/phomes` lists your party's shared homes
-- Setting and deleting requires the configured minimum party role (`ADMIN` by default; owners always qualify)
+- Setting and deleting party homes requires the party owner or a party moderator (`ADMIN`)
 - Party homes are stored by the party's UUID and are deleted automatically when the party disbands (including BLPC backing party IDs)
 - `/ptp <player>` teleports you to an online member of your own party
 
@@ -71,9 +71,9 @@ BLPC stays focused on parties, chunk claims and protection; BLPE is a separate a
 ## Requirements
 
 - Minecraft 1.12.2, Forge
-- **Required:** [BetterLinkPartyClaim](https://github.com/GTModpackTeam/BetterLinkPartyClaim) 0.20.0-beta or newer
+- **Required:** [BetterLinkPartyClaim](https://github.com/GTModpackTeam/BetterLinkPartyClaim) 0.22.0-beta or newer
 - **Required:** [ModularUI](https://www.curseforge.com/minecraft/mc-mods/modularui) 3.1.6 (declared by BLPC)
-- **Required by BLPC:** [MixinBooter](https://www.curseforge.com/minecraft/mc-mods/mixin-booter) 10.7
+- **Required by BLPC:** [MixinBooter](https://www.curseforge.com/minecraft/mc-mods/mixin-booter) 12.8 or newer
 - Java 8 compatible runtime
 
 ## For Developers
@@ -82,7 +82,7 @@ BLPE is built exclusively on BLPC's public addon API. See the [BLPC addon develo
 
 ## Permissions
 
-Nodes are registered with Forge's `PermissionAPI` at initialization with default level `OP`:
+BLPE registers its own nodes with Forge's `PermissionAPI` and checks them through BLPC's `PermissionUtil`. All nodes default to `OP`:
 
 | Node | Purpose |
 | --- | --- |
@@ -97,7 +97,7 @@ Player commands require no permission node.
 
 BLPE creates its configuration under `config/blpe/blpe.cfg` and supports the Forge configuration GUI.
 
-- **General:** maximum personal homes (`3`, `0` disables), maximum party homes (`5`, `0` disables), minimum party role to edit party homes (`ADMIN`), TPA request timeout (`60` seconds), maximum back history (`16`), `/spawn` dimension (`0`)
+- **General:** maximum personal homes (`3`, `0` disables), maximum party homes (`5`, `0` disables), TPA request timeout (`60` seconds), maximum back history (`16`), `/spawn` dimension (`0`)
 - **Teleport:** per-type `enabled`, `warmupSeconds`, `cooldownSeconds` and `allowCrossDimension` for home, party home, warp, spawn, back, TPA, party teleport, RTP and admin teleport
 - **RTP:** dimension (`0`; `-1` follows the player's current dimension), minimum/maximum distance from world spawn, maximum attempts, whether to avoid water-like biomes and whether to avoid BLPC claimed chunks (`true` by default)
 
@@ -116,20 +116,7 @@ This project uses the [GTModpackTeam Buildscripts](https://github.com/GTModpackT
 ./gradlew runClient
 ```
 
-BLPE depends on BLPC 0.20.0-beta from the local Maven repository (`com.github.gtexpert:blpc:0.20.0-beta`) because the public claim-query API used by `/rtp` is newer than the published CurseForge file. Build BLPC 0.20.0-beta and publish it to `mavenLocal()` before building BLPE:
-
-```bash
-# In the BetterLinkPartyClaim checkout, set in buildscript.properties:
-# customMavenPublishUrl = file:///<user-home>/.m2/repository
-./gradlew publishToMavenLocal
-```
-
-Then in this repository:
-
-```bash
-./gradlew build
-./gradlew runClient
-```
+Gradle resolves BLPC 0.22.0-beta from CurseMaven; no local BLPC build is required.
 
 ## Credits
 

@@ -68,7 +68,7 @@ blpe.home.list_header=ホーム一覧（%s）:
 
 # Party homes
 blpe.partyhome.not_in_party=パーティーに所属していません。
-blpe.partyhome.no_permission=パーティーホームを編集するには%s以上のパーティー権限が必要です。
+blpe.partyhome.no_permission=パーティーホームを編集できるのは、パーティーのオーナーとモデレーターだけです。
 blpe.partyhome.not_found=パーティーホーム「%s」は見つかりません。
 blpe.partyhome.disabled=パーティーホームは無効です。
 blpe.partyhome.limit=このパーティーのパーティーホーム上限数（%s）に達しています。

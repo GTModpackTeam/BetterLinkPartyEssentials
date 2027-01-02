@@ -40,5 +40,5 @@
 dependencies {
     // Published dependencies
     implementation("com.cleanroommc:modularui:3.1.6") { transitive = false } // ModularUI 3.1.6
-    implementation rfg.deobf("curse.maven:better-link-party-claim-1530505:10572870") // BetterLinkPartyClaim  0.20.0
+    implementation rfg.deobf("curse.maven:better-link-party-claim-1530505:10828184") // BetterLinkPartyClaim  0.22.0
 }
